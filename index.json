@@ -3403,12 +3403,12 @@
         "name": "Mapple",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.mapple",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.mapple-v16.10.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.mapple-v16.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.mapple.png"
         },
         "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
+        "versionCode": "11",
+        "versionName": "16.11",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
