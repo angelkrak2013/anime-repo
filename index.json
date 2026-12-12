@@ -4234,12 +4234,12 @@
         "name": "Anime Ninja",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeonlineninja",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animeonlineninja-v16.77.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animeonlineninja-v16.78.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeonlineninja.png"
         },
         "extensionLib": "16",
-        "versionCode": "77",
-        "versionName": "16.77",
+        "versionCode": "78",
+        "versionName": "16.78",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
