@@ -151,12 +151,12 @@
         "name": "ChineseAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.chineseanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.chineseanime-v14.38.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.chineseanime-v14.39.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.chineseanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "38",
-        "versionName": "14.38",
+        "versionCode": "39",
+        "versionName": "14.39",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -303,12 +303,12 @@
         "name": "JavGG",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.javgg",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.javgg-v14.24.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.javgg-v14.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.javgg.png"
         },
         "extensionLib": "14",
-        "versionCode": "24",
-        "versionName": "14.24",
+        "versionCode": "25",
+        "versionName": "14.25",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -323,12 +323,12 @@
         "name": "Jav Guru",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.javguru",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.javguru-v14.48.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.javguru-v14.49.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.javguru.png"
         },
         "extensionLib": "14",
-        "versionCode": "48",
-        "versionName": "14.48",
+        "versionCode": "49",
+        "versionName": "14.49",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -392,12 +392,12 @@
         "name": "LMAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.lmanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.lmanime-v14.32.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.lmanime-v14.33.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.lmanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "32",
-        "versionName": "14.32",
+        "versionCode": "33",
+        "versionName": "14.33",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -412,12 +412,12 @@
         "name": "Lunar",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.lunar",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.lunar-v16.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.lunar-v16.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.lunar.png"
         },
         "extensionLib": "16",
-        "versionCode": "28",
-        "versionName": "16.28",
+        "versionCode": "29",
+        "versionName": "16.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1025,12 +1025,12 @@
         "name": "SupJav",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.supjav",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.supjav-v14.33.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-all.supjav-v14.34.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.supjav.png"
         },
         "extensionLib": "14",
-        "versionCode": "33",
-        "versionName": "14.33",
+        "versionCode": "34",
+        "versionName": "14.34",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1179,12 +1179,12 @@
         "name": "Anime4up",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.anime4up",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.anime4up-v16.85.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.anime4up-v16.86.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.anime4up.png"
         },
         "extensionLib": "16",
-        "versionCode": "85",
-        "versionName": "16.85",
+        "versionCode": "86",
+        "versionName": "16.86",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1244,12 +1244,12 @@
         "name": "Animerco",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.animerco",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.animerco-v14.63.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.animerco-v14.64.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.animerco.png"
         },
         "extensionLib": "14",
-        "versionCode": "63",
-        "versionName": "14.63",
+        "versionCode": "64",
+        "versionName": "14.64",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1284,12 +1284,12 @@
         "name": "Arab Seed",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.arabseed",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.arabseed-v16.36.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.arabseed-v16.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.arabseed.png"
         },
         "extensionLib": "16",
-        "versionCode": "36",
-        "versionName": "16.36",
+        "versionCode": "37",
+        "versionName": "16.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1304,12 +1304,12 @@
         "name": "asia2tv",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.asia2tv",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.asia2tv-v16.40.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.asia2tv-v16.41.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.asia2tv.png"
         },
         "extensionLib": "16",
-        "versionCode": "40",
-        "versionName": "16.40",
+        "versionCode": "41",
+        "versionName": "16.41",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1344,12 +1344,12 @@
         "name": "Egy Dead",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.egydead",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.egydead-v14.32.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.egydead-v14.33.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.egydead.png"
         },
         "extensionLib": "14",
-        "versionCode": "32",
-        "versionName": "14.32",
+        "versionCode": "33",
+        "versionName": "14.33",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1404,12 +1404,12 @@
         "name": "Tuktuk Cinema",
         "packageName": "eu.kanade.tachiyomi.animeextension.ar.tuktukcinema",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.tuktukcinema-v14.13.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-ar.tuktukcinema-v14.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.ar.tuktukcinema.png"
         },
         "extensionLib": "14",
-        "versionCode": "13",
-        "versionName": "14.13",
+        "versionCode": "14",
+        "versionName": "14.14",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1884,12 +1884,12 @@
         "name": "Anime-Base",
         "packageName": "eu.kanade.tachiyomi.animeextension.de.animebase",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.animebase-v14.50.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.animebase-v14.51.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.animebase.png"
         },
         "extensionLib": "14",
-        "versionCode": "50",
-        "versionName": "14.50",
+        "versionCode": "51",
+        "versionName": "14.51",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2004,12 +2004,12 @@
         "name": "Kinoking",
         "packageName": "eu.kanade.tachiyomi.animeextension.de.kinoking",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.kinoking-v14.39.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.kinoking-v16.40.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.kinoking.png"
         },
-        "extensionLib": "14",
-        "versionCode": "39",
-        "versionName": "14.39",
+        "extensionLib": "16",
+        "versionCode": "40",
+        "versionName": "16.40",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2044,12 +2044,12 @@
         "name": "Moflix-Stream",
         "packageName": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.moflixstream-v14.31.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.moflixstream-v14.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.moflixstream.png"
         },
         "extensionLib": "14",
-        "versionCode": "31",
-        "versionName": "14.31",
+        "versionCode": "32",
+        "versionName": "14.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2104,12 +2104,12 @@
         "name": "AllAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.allanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.allanime-v16.69.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.allanime-v16.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.allanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "69",
-        "versionName": "16.69",
+        "versionCode": "70",
+        "versionName": "16.70",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2204,12 +2204,12 @@
         "name": "AniHQ",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.anihq",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.anihq-v16.7.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.anihq-v16.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anihq.png"
         },
         "extensionLib": "16",
-        "versionCode": "7",
-        "versionName": "16.7",
+        "versionCode": "8",
+        "versionName": "16.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2391,12 +2391,12 @@
         "name": "AnimeKhor",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animekhor",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animekhor-v14.32.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animekhor-v14.33.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animekhor.png"
         },
         "extensionLib": "14",
-        "versionCode": "32",
-        "versionName": "14.32",
+        "versionCode": "33",
+        "versionName": "14.33",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2411,12 +2411,12 @@
         "name": "Animenosub",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animenosub",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animenosub-v14.33.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animenosub-v14.34.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animenosub.png"
         },
         "extensionLib": "14",
-        "versionCode": "33",
-        "versionName": "14.33",
+        "versionCode": "34",
+        "versionName": "14.34",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2614,12 +2614,12 @@
         "name": "Animostream",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animostream",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animostream-v16.7.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animostream-v16.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animostream.png"
         },
         "extensionLib": "16",
-        "versionCode": "7",
-        "versionName": "16.7",
+        "versionCode": "8",
+        "versionName": "16.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2634,12 +2634,12 @@
         "name": "ANIMOTVSLASH",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.animotvslash",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animotvslash-v16.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.animotvslash-v16.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.animotvslash.png"
         },
         "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
+        "versionCode": "13",
+        "versionName": "16.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2757,12 +2757,12 @@
         "name": "AsiaFlix",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.asiaflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.asiaflix-v14.34.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.asiaflix-v14.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.asiaflix.png"
         },
         "extensionLib": "14",
-        "versionCode": "34",
-        "versionName": "14.34",
+        "versionCode": "35",
+        "versionName": "14.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3479,12 +3479,12 @@
         "name": "MKissa",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.mkissa",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.mkissa-v16.79.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.mkissa-v16.80.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.mkissa.png"
         },
         "extensionLib": "16",
-        "versionCode": "79",
-        "versionName": "16.79",
+        "versionCode": "80",
+        "versionName": "16.80",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3559,12 +3559,12 @@
         "name": "Myasiantv",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.myasiantv",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.myasiantv-v16.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.myasiantv-v16.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.myasiantv.png"
         },
         "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
+        "versionCode": "13",
+        "versionName": "16.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -3659,12 +3659,12 @@
         "name": "PinoyMoviePedia",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.pinoymoviepedia-v14.11.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.pinoymoviepedia-v16.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia.png"
         },
-        "extensionLib": "14",
-        "versionCode": "11",
-        "versionName": "14.11",
+        "extensionLib": "16",
+        "versionCode": "12",
+        "versionName": "16.12",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3850,12 +3850,12 @@
         "name": "Vegamovies",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.vegamovies",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.vegamovies-v16.37.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-en.vegamovies-v16.38.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.vegamovies.png"
         },
         "extensionLib": "16",
-        "versionCode": "37",
-        "versionName": "16.37",
+        "versionCode": "38",
+        "versionName": "16.38",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4134,12 +4134,12 @@
         "name": "AnimeAv1",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeav1",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animeav1-v16.15.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animeav1-v16.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeav1.png"
         },
         "extensionLib": "16",
-        "versionCode": "15",
-        "versionName": "16.15",
+        "versionCode": "16",
+        "versionName": "16.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4174,12 +4174,12 @@
         "name": "Animejl",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animejl",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animejl-v16.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animejl-v16.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animejl.png"
         },
         "extensionLib": "16",
-        "versionCode": "28",
-        "versionName": "16.28",
+        "versionCode": "29",
+        "versionName": "16.29",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -4194,12 +4194,12 @@
         "name": "AnimeLatinoHD",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animelatinohd",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animelatinohd-v14.59.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animelatinohd-v14.60.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animelatinohd.png"
         },
         "extensionLib": "14",
-        "versionCode": "59",
-        "versionName": "14.59",
+        "versionCode": "60",
+        "versionName": "14.60",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4214,12 +4214,12 @@
         "name": "Animenix",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animenix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animenix-v14.30.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animenix-v16.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animenix.png"
         },
-        "extensionLib": "14",
-        "versionCode": "30",
-        "versionName": "14.30",
+        "extensionLib": "16",
+        "versionCode": "32",
+        "versionName": "16.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4234,12 +4234,12 @@
         "name": "Anime Ninja",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeonlineninja",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animeonlineninja-v16.73.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.animeonlineninja-v16.77.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeonlineninja.png"
         },
         "extensionLib": "16",
-        "versionCode": "73",
-        "versionName": "16.73",
+        "versionCode": "77",
+        "versionName": "16.77",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -4254,12 +4254,12 @@
         "name": "AsiaLiveAction",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.asialiveaction",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.asialiveaction-v14.56.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.asialiveaction-v14.57.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.asialiveaction.png"
         },
         "extensionLib": "14",
-        "versionCode": "56",
-        "versionName": "14.56",
+        "versionCode": "57",
+        "versionName": "14.57",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4334,12 +4334,12 @@
         "name": "CineCalidad",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.cinecalidad",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cinecalidad-v14.44.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cinecalidad-v14.45.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.cinecalidad.png"
         },
         "extensionLib": "14",
-        "versionCode": "44",
-        "versionName": "14.44",
+        "versionCode": "45",
+        "versionName": "14.45",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4354,12 +4354,12 @@
         "name": "Cineplus123",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.cineplus123",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cineplus123-v14.25.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cineplus123-v16.27.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.cineplus123.png"
         },
-        "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
+        "extensionLib": "16",
+        "versionCode": "27",
+        "versionName": "16.27",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4374,12 +4374,12 @@
         "name": "Cuevana",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.cuevana",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cuevana-v14.72.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cuevana-v14.73.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.cuevana.png"
         },
         "extensionLib": "14",
-        "versionCode": "72",
-        "versionName": "14.72",
+        "versionCode": "73",
+        "versionName": "14.73",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4394,12 +4394,12 @@
         "name": "DeTodoPeliculas",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.detodopeliculas",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.detodopeliculas-v14.26.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.detodopeliculas-v16.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.detodopeliculas.png"
         },
-        "extensionLib": "14",
-        "versionCode": "26",
-        "versionName": "14.26",
+        "extensionLib": "16",
+        "versionCode": "28",
+        "versionName": "16.28",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4414,12 +4414,12 @@
         "name": "Doramasflix",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.doramasflix-v14.59.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.doramasflix-v14.60.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflix.png"
         },
         "extensionLib": "14",
-        "versionCode": "59",
-        "versionName": "14.59",
+        "versionCode": "60",
+        "versionName": "14.60",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4434,12 +4434,12 @@
         "name": "Doramasyt",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasyt",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.doramasyt-v14.45.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.doramasyt-v14.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasyt.png"
         },
         "extensionLib": "14",
-        "versionCode": "45",
-        "versionName": "14.45",
+        "versionCode": "46",
+        "versionName": "14.46",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4494,12 +4494,12 @@
         "name": "FlixLatam",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.flixlatam",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.flixlatam-v14.34.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.flixlatam-v16.36.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.flixlatam.png"
         },
-        "extensionLib": "14",
-        "versionCode": "34",
-        "versionName": "14.34",
+        "extensionLib": "16",
+        "versionCode": "36",
+        "versionName": "16.36",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4514,12 +4514,12 @@
         "name": "Gnula",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.gnula",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.gnula-v14.57.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.gnula-v14.58.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.gnula.png"
         },
         "extensionLib": "14",
-        "versionCode": "57",
-        "versionName": "14.57",
+        "versionCode": "58",
+        "versionName": "14.58",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4534,12 +4534,12 @@
         "name": "Hackstore",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hackstore",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hackstore-v14.48.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hackstore-v14.49.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hackstore.png"
         },
         "extensionLib": "14",
-        "versionCode": "48",
-        "versionName": "14.48",
+        "versionCode": "49",
+        "versionName": "14.49",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4574,12 +4574,12 @@
         "name": "Hentaila",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaila",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hentaila-v14.52.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hentaila-v14.53.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaila.png"
         },
         "extensionLib": "14",
-        "versionCode": "52",
-        "versionName": "14.52",
+        "versionCode": "53",
+        "versionName": "14.53",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -4594,12 +4594,12 @@
         "name": "HentaiTk",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaitk",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hentaitk-v14.32.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hentaitk-v14.33.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaitk.png"
         },
         "extensionLib": "14",
-        "versionCode": "32",
-        "versionName": "14.32",
+        "versionCode": "33",
+        "versionName": "14.33",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -4634,12 +4634,12 @@
         "name": "Katanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.katanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.katanime-v14.29.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.katanime-v14.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.katanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "29",
-        "versionName": "14.29",
+        "versionCode": "30",
+        "versionName": "14.30",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4654,12 +4654,12 @@
         "name": "LACartoons",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.lacartoons",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.lacartoons-v14.30.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.lacartoons-v14.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.lacartoons.png"
         },
         "extensionLib": "14",
-        "versionCode": "30",
-        "versionName": "14.30",
+        "versionCode": "31",
+        "versionName": "14.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4674,12 +4674,12 @@
         "name": "LaMovie",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.lamovie",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.lamovie-v14.35.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.lamovie-v14.36.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.lamovie.png"
         },
         "extensionLib": "14",
-        "versionCode": "35",
-        "versionName": "14.35",
+        "versionCode": "36",
+        "versionName": "14.36",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4694,12 +4694,12 @@
         "name": "Latanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.latanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.latanime-v16.51.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.latanime-v16.52.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "51",
-        "versionName": "16.51",
+        "versionCode": "52",
+        "versionName": "16.52",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -4714,12 +4714,12 @@
         "name": "LegionAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.legionanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.legionanime-v14.54.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.legionanime-v14.55.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.legionanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "54",
-        "versionName": "14.54",
+        "versionCode": "55",
+        "versionName": "14.55",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4754,12 +4754,12 @@
         "name": "MetroSeries",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.metroseries",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.metroseries-v14.39.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.metroseries-v14.40.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.metroseries.png"
         },
         "extensionLib": "14",
-        "versionCode": "39",
-        "versionName": "14.39",
+        "versionCode": "40",
+        "versionName": "14.40",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4774,12 +4774,12 @@
         "name": "MhdFlix",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.mhdflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.mhdflix-v14.30.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.mhdflix-v14.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.mhdflix.png"
         },
         "extensionLib": "14",
-        "versionCode": "30",
-        "versionName": "14.30",
+        "versionCode": "31",
+        "versionName": "14.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4794,12 +4794,12 @@
         "name": "MonosChinos",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.monoschinos",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.monoschinos-v14.62.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.monoschinos-v14.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.monoschinos.png"
         },
         "extensionLib": "14",
-        "versionCode": "62",
-        "versionName": "14.62",
+        "versionCode": "63",
+        "versionName": "14.63",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4814,12 +4814,12 @@
         "name": "MundoDonghua",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.mundodonghua",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.mundodonghua-v14.51.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.mundodonghua-v14.52.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.mundodonghua.png"
         },
         "extensionLib": "14",
-        "versionCode": "51",
-        "versionName": "14.51",
+        "versionCode": "52",
+        "versionName": "14.52",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4874,12 +4874,12 @@
         "name": "PelisForte",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisforte",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.pelisforte-v14.58.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.pelisforte-v14.59.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisforte.png"
         },
         "extensionLib": "14",
-        "versionCode": "58",
-        "versionName": "14.58",
+        "versionCode": "59",
+        "versionName": "14.59",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4894,12 +4894,12 @@
         "name": "PelisPlusHD",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.pelisplushd-v16.101.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.pelisplushd-v16.102.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplushd.png"
         },
         "extensionLib": "16",
-        "versionCode": "101",
-        "versionName": "16.101",
+        "versionCode": "102",
+        "versionName": "16.102",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4914,12 +4914,12 @@
         "name": "PelisPlusPh",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.pelisplusph-v16.102.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.pelisplusph-v16.103.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisplusph.png"
         },
         "extensionLib": "16",
-        "versionCode": "102",
-        "versionName": "16.102",
+        "versionCode": "103",
+        "versionName": "16.103",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4954,12 +4954,12 @@
         "name": "SeriesKao",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.serieskao",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.serieskao-v14.30.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.serieskao-v14.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.serieskao.png"
         },
         "extensionLib": "14",
-        "versionCode": "30",
-        "versionName": "14.30",
+        "versionCode": "31",
+        "versionName": "14.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4974,12 +4974,12 @@
         "name": "SoloLatino",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.sololatino",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.sololatino-v14.33.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.sololatino-v16.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.sololatino.png"
         },
-        "extensionLib": "14",
-        "versionCode": "33",
-        "versionName": "14.33",
+        "extensionLib": "16",
+        "versionCode": "35",
+        "versionName": "16.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5060,12 +5060,12 @@
         "name": "VerAni.me",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.veranime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.veranime-v14.10.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.veranime-v14.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.veranime.png"
         },
         "extensionLib": "14",
-        "versionCode": "10",
-        "versionName": "14.10",
+        "versionCode": "11",
+        "versionName": "14.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5080,12 +5080,12 @@
         "name": "VerAnimes",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.veranimes",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.veranimes-v14.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.veranimes-v14.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.veranimes.png"
         },
         "extensionLib": "14",
-        "versionCode": "28",
-        "versionName": "14.28",
+        "versionCode": "29",
+        "versionName": "14.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5100,12 +5100,12 @@
         "name": "VerPelisTop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.verpelistop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.verpelistop-v14.17.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.verpelistop-v16.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.verpelistop.png"
         },
-        "extensionLib": "14",
-        "versionCode": "17",
-        "versionName": "14.17",
+        "extensionLib": "16",
+        "versionCode": "19",
+        "versionName": "16.19",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5120,12 +5120,12 @@
         "name": "Zonaleros",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.zonaleros",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.zonaleros-v14.25.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.zonaleros-v14.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.zonaleros.png"
         },
         "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
+        "versionCode": "26",
+        "versionName": "14.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5140,12 +5140,12 @@
         "name": "Anime-Sama",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.animesama",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.animesama-v16.36.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.animesama-v16.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.animesama.png"
         },
         "extensionLib": "16",
-        "versionCode": "36",
-        "versionName": "16.36",
+        "versionCode": "37",
+        "versionName": "16.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5160,12 +5160,12 @@
         "name": "FRAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.franime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.franime-v16.33.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.franime-v16.34.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.franime.png"
         },
         "extensionLib": "16",
-        "versionCode": "33",
-        "versionName": "16.33",
+        "versionCode": "34",
+        "versionName": "16.34",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -5180,12 +5180,12 @@
         "name": "French Anime",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.frenchanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.frenchanime-v14.37.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.frenchanime-v14.38.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.frenchanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "37",
-        "versionName": "14.37",
+        "versionCode": "38",
+        "versionName": "14.38",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5200,12 +5200,12 @@
         "name": "HDS",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.hds",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.hds-v14.24.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.hds-v16.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.hds.png"
         },
-        "extensionLib": "14",
-        "versionCode": "24",
-        "versionName": "14.24",
+        "extensionLib": "16",
+        "versionCode": "25",
+        "versionName": "16.25",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5220,12 +5220,12 @@
         "name": "JetAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.jetanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.jetanime-v14.25.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.jetanime-v16.26.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.jetanime.png"
         },
-        "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
+        "extensionLib": "16",
+        "versionCode": "26",
+        "versionName": "16.26",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5240,12 +5240,12 @@
         "name": "OtakuFR",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.otakufr",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.otakufr-v14.46.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.otakufr-v14.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.otakufr.png"
         },
         "extensionLib": "14",
-        "versionCode": "46",
-        "versionName": "14.46",
+        "versionCode": "47",
+        "versionName": "14.47",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5280,12 +5280,12 @@
         "name": "Vostfree",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.vostfree",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.vostfree-v14.46.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.vostfree-v14.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.vostfree.png"
         },
         "extensionLib": "14",
-        "versionCode": "46",
-        "versionName": "14.46",
+        "versionCode": "47",
+        "versionName": "14.47",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5300,12 +5300,12 @@
         "name": "Wiflix",
         "packageName": "eu.kanade.tachiyomi.animeextension.fr.wiflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.wiflix-v14.34.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-fr.wiflix-v14.35.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.fr.wiflix.png"
         },
         "extensionLib": "14",
-        "versionCode": "34",
-        "versionName": "14.34",
+        "versionCode": "35",
+        "versionName": "14.35",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5360,12 +5360,12 @@
         "name": "Toonhub4u",
         "packageName": "eu.kanade.tachiyomi.animeextension.hi.toonhub4u",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-hi.toonhub4u-v16.16.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-hi.toonhub4u-v16.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.hi.toonhub4u.png"
         },
         "extensionLib": "16",
-        "versionCode": "16",
-        "versionName": "16.16",
+        "versionCode": "17",
+        "versionName": "16.17",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5440,12 +5440,12 @@
         "name": "Kuramanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.kuramanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-id.kuramanime-v14.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-id.kuramanime-v14.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.kuramanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "28",
-        "versionName": "14.28",
+        "versionCode": "29",
+        "versionName": "14.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5540,12 +5540,12 @@
         "name": "OtakuDesu",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.otakudesu",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-id.otakudesu-v14.45.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-id.otakudesu-v14.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.id.otakudesu.png"
         },
         "extensionLib": "14",
-        "versionCode": "45",
-        "versionName": "14.45",
+        "versionCode": "46",
+        "versionName": "14.46",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5864,12 +5864,12 @@
         "name": "AnimePlay",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animeplay",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animeplay-v16.16.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animeplay-v16.18.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animeplay.png"
         },
         "extensionLib": "16",
-        "versionCode": "16",
-        "versionName": "16.16",
+        "versionCode": "18",
+        "versionName": "16.18",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -5884,12 +5884,12 @@
         "name": "AnimePlayer",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animeplayer",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animeplayer-v14.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animeplayer-v16.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animeplayer.png"
         },
-        "extensionLib": "14",
-        "versionCode": "12",
-        "versionName": "14.12",
+        "extensionLib": "16",
+        "versionCode": "13",
+        "versionName": "16.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -5904,12 +5904,12 @@
         "name": "AnimeQ",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animeq",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animeq-v14.11.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animeq-v16.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animeq.png"
         },
-        "extensionLib": "14",
-        "versionCode": "11",
-        "versionName": "14.11",
+        "extensionLib": "16",
+        "versionCode": "12",
+        "versionName": "16.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -5944,12 +5944,12 @@
         "name": "AnimesDrive",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesdrive",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesdrive-v14.13.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesdrive-v16.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesdrive.png"
         },
-        "extensionLib": "14",
-        "versionCode": "13",
-        "versionName": "14.13",
+        "extensionLib": "16",
+        "versionCode": "14",
+        "versionName": "16.14",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -5984,12 +5984,12 @@
         "name": "TopAnimes",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesgratis",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesgratis-v16.56.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesgratis-v16.58.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesgratis.png"
         },
         "extensionLib": "16",
-        "versionCode": "56",
-        "versionName": "16.56",
+        "versionCode": "58",
+        "versionName": "16.58",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6044,12 +6044,12 @@
         "name": "Animes Online CC",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesonlinecc",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesonlinecc-v14.9.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesonlinecc-v16.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesonlinecc.png"
         },
-        "extensionLib": "14",
-        "versionCode": "9",
-        "versionName": "14.9",
+        "extensionLib": "16",
+        "versionCode": "10",
+        "versionName": "16.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -6064,12 +6064,12 @@
         "name": "AnimesOnlineCloud",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesonlinecloud-v14.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.animesonlinecloud-v16.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud.png"
         },
-        "extensionLib": "14",
-        "versionCode": "12",
-        "versionName": "14.12",
+        "extensionLib": "16",
+        "versionCode": "13",
+        "versionName": "16.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -6224,12 +6224,12 @@
         "name": "Aniture PT",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.aniture",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.aniture-v16.2.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.aniture-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.aniture.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6264,12 +6264,12 @@
         "name": "BetterAnimeIo",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.betteranimeio",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.betteranimeio-v14.5.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.betteranimeio-v16.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.betteranimeio.png"
         },
-        "extensionLib": "14",
-        "versionCode": "5",
-        "versionName": "14.5",
+        "extensionLib": "16",
+        "versionCode": "6",
+        "versionName": "16.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6485,12 +6485,12 @@
         "name": "Pi Fansubs",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.pifansubs",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.pifansubs-v14.36.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.pifansubs-v16.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.pifansubs.png"
         },
-        "extensionLib": "14",
-        "versionCode": "36",
-        "versionName": "14.36",
+        "extensionLib": "16",
+        "versionCode": "37",
+        "versionName": "16.37",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -6625,12 +6625,12 @@
         "name": "Startflix",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.startflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.startflix-v16.10.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-pt.startflix-v16.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.startflix.png"
         },
         "extensionLib": "16",
-        "versionCode": "10",
-        "versionName": "16.10",
+        "versionCode": "12",
+        "versionName": "16.12",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6916,12 +6916,12 @@
         "name": "Animeler",
         "packageName": "eu.kanade.tachiyomi.animeextension.tr.animeler",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-tr.animeler-v14.41.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-tr.animeler-v14.42.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.tr.animeler.png"
         },
         "extensionLib": "14",
-        "versionCode": "41",
-        "versionName": "14.41",
+        "versionCode": "42",
+        "versionName": "14.42",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6936,12 +6936,12 @@
         "name": "Anizm",
         "packageName": "eu.kanade.tachiyomi.animeextension.tr.anizm",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-tr.anizm-v14.52.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-tr.anizm-v14.53.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.tr.anizm.png"
         },
         "extensionLib": "14",
-        "versionCode": "52",
-        "versionName": "14.52",
+        "versionCode": "53",
+        "versionName": "14.53",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
