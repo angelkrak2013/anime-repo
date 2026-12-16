@@ -1900,12 +1900,12 @@
         "name": "Anime-Base",
         "packageName": "eu.kanade.tachiyomi.animeextension.de.animebase",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.animebase-v14.51.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-de.animebase-v14.52.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.de.animebase.png"
         },
         "extensionLib": "14",
-        "versionCode": "51",
-        "versionName": "14.51",
+        "versionCode": "52",
+        "versionName": "14.52",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -4410,12 +4410,12 @@
         "name": "DeTodoPeliculas",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.detodopeliculas",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.detodopeliculas-v16.28.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.detodopeliculas-v16.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.detodopeliculas.png"
         },
         "extensionLib": "16",
-        "versionCode": "28",
-        "versionName": "16.28",
+        "versionCode": "29",
+        "versionName": "16.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
