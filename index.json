@@ -5052,12 +5052,12 @@
         "name": "LegionAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.legionanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.legionanime-v16.57.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.legionanime-v16.59.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.legionanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "57",
-        "versionName": "16.57",
+        "versionCode": "59",
+        "versionName": "16.59",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5332,12 +5332,12 @@
         "name": "TioanimeH",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.tioanimeh",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.tioanimeh-v16.44.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.tioanimeh-v16.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.tioanimeh.png"
         },
         "extensionLib": "16",
-        "versionCode": "44",
-        "versionName": "16.44",
+        "versionCode": "46",
+        "versionName": "16.46",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
