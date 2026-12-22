@@ -4912,12 +4912,12 @@
         "name": "Hentaila",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaila",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hentaila-v16.56.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.hentaila-v16.57.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaila.png"
         },
         "extensionLib": "16",
-        "versionCode": "56",
-        "versionName": "16.56",
+        "versionCode": "57",
+        "versionName": "16.57",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -4952,12 +4952,12 @@
         "name": "Jkanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.jkanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.jkanime-v16.61.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.jkanime-v16.62.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.jkanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "61",
-        "versionName": "16.61",
+        "versionCode": "62",
+        "versionName": "16.62",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
