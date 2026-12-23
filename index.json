@@ -4672,12 +4672,12 @@
         "name": "CineCalidad",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.cinecalidad",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cinecalidad-v16.50.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/apk/aniyomi-es.cinecalidad-v16.51.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.cinecalidad.png"
         },
         "extensionLib": "16",
-        "versionCode": "50",
-        "versionName": "16.50",
+        "versionCode": "51",
+        "versionName": "16.51",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
