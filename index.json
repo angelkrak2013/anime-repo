@@ -4564,12 +4564,12 @@
         "name": "AnimeDBS",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animedbs",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.animedbs-v16.12.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.animedbs-v16.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animedbs.png"
         },
         "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
+        "versionCode": "13",
+        "versionName": "16.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -4644,19 +4644,19 @@
         "name": "Anime Ninja",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animeonlineninja",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.animeonlineninja-v16.86.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.animeonlineninja-v16.88.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animeonlineninja.png"
         },
         "extensionLib": "16",
-        "versionCode": "86",
-        "versionName": "16.86",
+        "versionCode": "88",
+        "versionName": "16.88",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "2765997893095141044",
             "name": "Anime Ninja",
             "language": "es",
-            "homeUrl": "https://www.veranime.ninja"
+            "homeUrl": "https://veranime.ninja"
           }
         ]
       },
@@ -4969,12 +4969,12 @@
         "name": "Drama Dunyam",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.dramadunyam",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.dramadunyam-v16.7.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.dramadunyam-v16.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.dramadunyam.png"
         },
         "extensionLib": "16",
-        "versionCode": "7",
-        "versionName": "16.7",
+        "versionCode": "8",
+        "versionName": "16.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -5349,12 +5349,12 @@
         "name": "Narto Drama",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.nartodrama",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.nartodrama-v16.7.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.nartodrama-v16.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.nartodrama.png"
         },
         "extensionLib": "16",
-        "versionCode": "7",
-        "versionName": "16.7",
+        "versionCode": "8",
+        "versionName": "16.8",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -5559,12 +5559,12 @@
         "name": "TVAnime",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.tvanime",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.tvanime-v16.14.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.tvanime-v16.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.tvanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "14",
-        "versionName": "16.14",
+        "versionCode": "15",
+        "versionName": "16.15",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
