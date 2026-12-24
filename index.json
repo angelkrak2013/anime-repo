@@ -4109,12 +4109,12 @@
         "name": "Re:ANIME",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.reanime",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-en.reanime-v16.22.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-en.reanime-v16.23.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.reanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "22",
-        "versionName": "16.22",
+        "versionCode": "23",
+        "versionName": "16.23",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
