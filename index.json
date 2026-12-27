@@ -4604,12 +4604,12 @@
         "name": "AnimeLatinoHD",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animelatinohd",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.animelatinohd-v16.66.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-es.animelatinohd-v16.67.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animelatinohd.png"
         },
         "extensionLib": "16",
-        "versionCode": "66",
-        "versionName": "16.66",
+        "versionCode": "67",
+        "versionName": "16.67",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -7188,12 +7188,12 @@
         "name": "Startflix",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.startflix",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-pt.startflix-v16.24.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-pt.startflix-v16.25.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.startflix.png"
         },
         "extensionLib": "16",
-        "versionCode": "24",
-        "versionName": "16.24",
+        "versionCode": "25",
+        "versionName": "16.25",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
