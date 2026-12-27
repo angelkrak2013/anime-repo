@@ -6387,12 +6387,12 @@
         "name": "Anikyuu",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.anikyuu",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-pt.anikyuu-v16.31.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-pt.anikyuu-v16.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.anikyuu.png"
         },
         "extensionLib": "16",
-        "versionCode": "31",
-        "versionName": "16.31",
+        "versionCode": "32",
+        "versionName": "16.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
