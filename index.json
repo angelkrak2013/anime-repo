@@ -4025,12 +4025,12 @@
         "name": "OneTouch TV",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.onetouchtv",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-en.onetouchtv-v16.9.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-en.onetouchtv-v16.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.onetouchtv.png"
         },
         "extensionLib": "16",
-        "versionCode": "9",
-        "versionName": "16.9",
+        "versionCode": "10",
+        "versionName": "16.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
