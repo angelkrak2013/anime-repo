@@ -91,12 +91,12 @@
         "name": "AniPM",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.anipm",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-all.anipm-v16.12.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-all.anipm-v16.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.anipm.png"
         },
         "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
+        "versionCode": "13",
+        "versionName": "16.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -262,9 +262,9 @@
             "homeUrl": "https://anipm.pk"
           },
           {
-            "id": "2177431855843475878",
+            "id": "1966666699529727912",
             "name": "AniPM",
-            "language": "fil",
+            "language": "tl",
             "homeUrl": "https://anipm.pk"
           },
           {
@@ -298,12 +298,6 @@
             "homeUrl": "https://anipm.pk"
           },
           {
-            "id": "7755555978096041325",
-            "name": "AniPM",
-            "language": "yue",
-            "homeUrl": "https://anipm.pk"
-          },
-          {
             "id": "3680549839114602208",
             "name": "AniPM",
             "language": "jv",
@@ -334,12 +328,6 @@
             "homeUrl": "https://anipm.pk"
           },
           {
-            "id": "8203168681703391967",
-            "name": "AniPM",
-            "language": "new",
-            "homeUrl": "https://anipm.pk"
-          },
-          {
             "id": "2459573731017299565",
             "name": "AniPM",
             "language": "sk",
@@ -367,12 +355,6 @@
             "id": "1359386709347134379",
             "name": "AniPM",
             "language": "ch",
-            "homeUrl": "https://anipm.pk"
-          },
-          {
-            "id": "3146848755986215514",
-            "name": "AniPM",
-            "language": "cmn",
             "homeUrl": "https://anipm.pk"
           },
           {
@@ -4109,12 +4091,12 @@
         "name": "Re:ANIME",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.reanime",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-en.reanime-v16.23.apk",
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-en.reanime-v16.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.reanime.png"
         },
         "extensionLib": "16",
-        "versionCode": "23",
-        "versionName": "16.23",
+        "versionCode": "24",
+        "versionName": "16.24",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
