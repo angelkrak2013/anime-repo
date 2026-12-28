@@ -6806,6 +6806,26 @@
         ]
       },
       {
+        "name": "Atlasanime",
+        "packageName": "eu.kanade.tachiyomi.animeextension.pt.atlasanime",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/angelkrak2013/anime-repo/repo/apk/aniyomi-pt.atlasanime-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/angelkrak2013/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.pt.atlasanime.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "763857381018335976",
+            "name": "Atlasanime",
+            "language": "pt-BR",
+            "homeUrl": "https://atlasanime.com.br"
+          }
+        ]
+      },
+      {
         "name": "Berry Animes",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.berryanimes",
         "resources": {
